@@ -1,14 +1,14 @@
 ## Infografías
 
 ### [1. Anatomía de una Web](https://github.com/achique-luisdan/web-cake-shop/wiki/1.-Anatom%C3%ADa-de-una-Web)
-_25-09-2022_
+[_25-09-2022_](https://github.com/achique-luisdan/web-cake-shop/wiki/1.-Anatom%C3%ADa-de-una-Web)
  
 Parte I: `<head></head>`
 
 Parte II: `<body></body>`
 
-### [2. Selectores CSS](https://github.com/achique-luisdan/web-cake-shop/wiki/2.-Selectores-CSS) 
-_01-10-2022_
+### [2. Selectores CSS](https://github.com/achique-luisdan/web-cake-shop/wiki/2.-Selectores-CSS)
+[_01-10-2022_](https://github.com/achique-luisdan/web-cake-shop/wiki/2.-Selectores-CSS)
 
 Parte I: Básicos
 
