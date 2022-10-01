@@ -6,8 +6,13 @@ Parte I: `<head></head>`
 
 Parte II: `<body></body>`
 
-### 2. Selectores CSS
-Puntos importantes (cascada, especificidad)
+### [2. Selectores CSS](https://github.com/achique-luisdan/web-cake-shop/wiki/2.-Selectores-CSS) 
+
+Parte I: Básicos
+
+Parte II: Combinadores
+
+Parte III: Pseudos
 
 ### 3. Flexbox CSS
 
