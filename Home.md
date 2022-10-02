@@ -20,8 +20,11 @@ Parte III: Pseudos
 _04-10-2022 (próximamente)_
 
 ### 4. Views en Django
-Estática
-Dinámica (con models)
+_08-10-2022 (próximamente)_
+
+Parte I: Estática
+
+Parte II: Dinámica (con models)
 
 ### 5. Consumir API con JavaScript
 Fetch
