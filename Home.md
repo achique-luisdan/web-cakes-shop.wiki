@@ -27,4 +27,6 @@ Parte I: Estática
 Parte II: Dinámica (con models)
 
 ### 5. Consumir API con JavaScript
+_11-10-2022 Martes (próximamente)_
+
 Fetch
