@@ -18,15 +18,3 @@ Parte III: Pseudos
 
 ### [3. Flexbox CSS](https://github.com/achique-luisdan/web-cake-shop/wiki/3.-Flexbox-CSS)
 [_04-10-2022 Martes_](https://github.com/achique-luisdan/web-cake-shop/wiki/3.-Flexbox-CSS)
-
-### 4. Views en Django
-_08-10-2022 Sábado (próximamente)_
-
-Parte I: Estática
-
-Parte II: Dinámica (con models)
-
-### 5. Consumir API con JavaScript
-_11-10-2022 Martes (próximamente)_
-
-Fetch
