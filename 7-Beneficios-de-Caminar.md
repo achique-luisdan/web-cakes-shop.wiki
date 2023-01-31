@@ -1,3 +1,5 @@
+![7 Beneficios de Caminar](https://github.com/achique-luisdan/web-cake-shop/blob/main/docs/1_BONUS_7_BENEFICIOS_DE_CAMINAR.png)
+
 > Alejandro Pedrique - Full Stack Programmer | Redacción y Fotografía
 
 ## 1. Respirar aire fresco
