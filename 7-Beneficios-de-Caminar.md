@@ -1,5 +1,3 @@
-# 7 Beneficios de Caminar
-
 > Alejandro Pedrique - Full Stack Programmer | Redacción y Fotografía
 
 ## 1. Respirar aire fresco
