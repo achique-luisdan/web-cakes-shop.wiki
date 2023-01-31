@@ -19,5 +19,6 @@ Parte III: Pseudos
 ### [3. Flexbox CSS](https://github.com/achique-luisdan/web-cake-shop/wiki/3.-Flexbox-CSS)
 [_04-10-2022 Martes_](https://github.com/achique-luisdan/web-cake-shop/wiki/3.-Flexbox-CSS)
 
-### [4. 7 Beneficios de Caminar](https://github.com/achique-luisdan/web-cake-shop/wiki/3.-Flexbox-CSS)
-[_31-01-2023 Martes_](https://github.com/achique-luisdan/web-cake-shop/wiki/3.-Flexbox-CSS)
+### Bonus
+### [7 Beneficios de Caminar](https://github.com/achique-luisdan/web-cakes-shop/wiki/7-Beneficios-de-Caminar)
+[_31-01-2023 Martes_](https://github.com/achique-luisdan/web-cakes-shop/wiki/7-Beneficios-de-Caminar)
